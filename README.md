@@ -4,14 +4,13 @@ Minimal starter with [Vite](https://vitejs.dev/) and `ui-foundations` (CSS-first
 
 ## Requirements
 
-- Node.js 18+
-- npm 9+
+- Node.js 22.12+
+- npm
 
 ## Setup
 
 ```bash
-npm install
-npm install ui-foundations
+npm ci
 ```
 
 ## Development

@@ -26,34 +26,34 @@ document.querySelector("#app").innerHTML = `
   <main class="page">
     <header class="hero">
       <h1>UI Foundations - Vanilla Example</h1>
-      <p>Example page using your published package classes: <code>.button</code>, <code>.input</code>, <code>.field-label</code>, <code>.checkbox</code>.</p>
+      <p>Example page using the published package classes <code>.uif-button</code>, <code>.uif-input</code>, <code>.uif-field-label</code>, and <code>.uif-checkbox</code>.</p>
     </header>
 
     <section class="grid">
       <article class="card form">
         <h2>Newsletter Form</h2>
         <div class="stack">
-          <label class="field-label" for="email">
-            <span class="label-content">
-              <span class="label-content__text">Email address</span>
+          <label class="uif-field-label" for="email">
+            <span class="uif-label-content">
+              <span class="uif-label-content-text">Email address</span>
             </span>
           </label>
-          <input class="input" id="email" type="email" placeholder="you@example.com" />
+          <input class="uif-input" id="email" type="email" placeholder="you@example.com" />
 
-          <label class="checkbox-field">
-            <input class="checkbox" type="checkbox" />
-            <span>I agree to receive product updates</span>
+          <label class="uif-checkbox-field">
+            <input class="uif-checkbox" type="checkbox" />
+            <span class="uif-checkbox-field-text">I agree to receive product updates</span>
           </label>
 
           <div class="button-group" role="group" aria-label="Form actions">
-            <button class="button" type="button">
-              <span class="label-content"><span class="label-content__text">Submit</span></span>
+            <button class="uif-button" type="button">
+              <span class="uif-label-content"><span class="uif-label-content-text">Submit</span></span>
             </button>
-            <button class="button outline" type="button">
-              <span class="label-content"><span class="label-content__text">Preview</span></span>
+            <button class="uif-button outline" type="button">
+              <span class="uif-label-content"><span class="uif-label-content-text">Preview</span></span>
             </button>
-            <button class="button ghost" type="button">
-              <span class="label-content"><span class="label-content__text">Reset</span></span>
+            <button class="uif-button ghost" type="button">
+              <span class="uif-label-content"><span class="uif-label-content-text">Reset</span></span>
             </button>
           </div>
         </div>
@@ -62,10 +62,10 @@ document.querySelector("#app").innerHTML = `
       <article class="card actions">
         <h2>Button States</h2>
         <div class="stack">
-          <button class="button" type="button"><span class="label-content"><span class="label-content__text">Primary</span></span></button>
-          <button class="button outline" type="button"><span class="label-content"><span class="label-content__text">Outline</span></span></button>
-          <button class="button ghost" type="button"><span class="label-content"><span class="label-content__text">Ghost</span></span></button>
-          <button class="button" type="button" disabled><span class="label-content"><span class="label-content__text">Disabled</span></span></button>
+          <button class="uif-button" type="button"><span class="uif-label-content"><span class="uif-label-content-text">Primary</span></span></button>
+          <button class="uif-button outline" type="button"><span class="uif-label-content"><span class="uif-label-content-text">Outline</span></span></button>
+          <button class="uif-button ghost" type="button"><span class="uif-label-content"><span class="uif-label-content-text">Ghost</span></span></button>
+          <button class="uif-button" type="button" disabled><span class="uif-label-content"><span class="uif-label-content-text">Disabled</span></span></button>
         </div>
         <p class="help">Run <code>npm run dev</code> to preview.</p>
       </article>
